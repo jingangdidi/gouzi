@@ -1,4 +1,4 @@
-# chatsong
+# gouzi
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/jingangdidi/gouzi/blob/main/LICENSE)
 
 [English readme](https://github.com/jingangdidi/gouzi/blob/main/README.md)
