@@ -1,7 +1,7 @@
 # gouzi
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/jingangdidi/gouzi/blob/main/LICENSE)
 
-[English readme](https://github.com/jingangdidi/gouzi/blob/main/README.md)
+[中文文档](https://github.com/jingangdidi/gouzi/blob/main/README_zh.md)
 
 **A voice assistant based on Qwen3-Omni, supporting voice cloning ([OpenVoice](https://github.com/myshell-ai/OpenVoice)) to customize the assistant's voice. No installation required, just a single ~18MB executable file. All chat audio is saved locally.**
 
