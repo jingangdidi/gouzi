@@ -1,0 +1,36 @@
+[package]
+name = "gouzi"
+version.workspace = true
+edition.workspace = true
+description.workspace = true
+repository.workspace = true
+keywords.workspace = true
+license.workspace = true
+
+[dependencies]
+argh = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+openai_dive = { workspace = true }
+futures = { workspace = true }
+uuid = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+once_cell = { workspace = true }
+time = { workspace = true }
+ron = { workspace = true }
+base64 = { workspace = true }
+rodio = { workspace = true }
+cpal = { workspace = true }
+hound = { workspace = true }
+rubato = { workspace = true }
+voice_clone_lib = { workspace = true }
+
+[features]
+default = [] # default not use voice clone
+voice_clone_cpu = ["voice_clone_lib/cpu"] # use cpu
+voice_clone_cuda = ["voice_clone_lib/cuda"] # use cuda
+voice_clone_metal = ["voice_clone_lib/metal"] # use metal

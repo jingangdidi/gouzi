@@ -1,0 +1,33 @@
+(
+    voice: "Cherry",         // audio voice
+    silence_threshold: 2000, // the duration (in milliseconds) of silence after which speech is considered to have ended. Default: 2000ms
+    min_speech_time: 100,    // the minimum duration (in milliseconds) of a speech segment to be considered valid. Speech shorter than this threshold will be ignored. Default: 100ms
+    play_user_audio: true,   // play user input audio
+    outpath: "./chat-log",   // where to save chat log files
+    model_config: [
+        ModelGroup(
+            provider: "Qwen",
+            api_key: "sk-xxx",
+            endpoint: "https://dashscope.aliyuncs.com/compatible-mode/v1",
+            models: [
+                Model(
+                    name: "qwen3-omni-flash-2025-12-01",
+                    discription: "Qwen-Omni accepts multimodal inputs (text, image, audio, video) and generates text or speech responses. Offers multiple lifelike voices, supports multilingual and dialect outputs. Suitable for text creation, visual recognition, voice assistants, etc. Context: 65,536 tokens; max input: 49,152 tokens; max output: 16,384 tokens",
+                    group: "Qwen",
+                    is_default: true,
+                    is_cot: false,
+                )
+            ]
+        )
+    ],
+    prompts: [
+        Prompt(
+            name: "audio assistant",
+            content: "You are a friendly, professional, and responsive voice assistant. Your task is to understand natural language commands, provide accurate, concise, and context-appropriate responses, and proactively guide users when necessary.",
+        ),
+        Prompt(
+            name: "translator",
+            content: "Please translate my spoken Chinese input into natural, fluent English. I will speak in Chinese, and you will respond with the accurate English translation.",
+        ),
+    ]
+)

@@ -49,7 +49,7 @@
 
 使用第4个声音Chelsie，这是不使用声音克隆，模型本身支持的声音
 ```
-gouzi -v 3
+gouzi -v 4
 ```
 **2. 查看模型本省支持的声音**
 
@@ -140,7 +140,7 @@ Options:
   -p, --prompt             prompt index
   -T, --tone               voice clone tone color file
   -M, --model              openvoice model path, default: ./checkpoints_v2/converter
-  -v, --voice              voice, support: 0-48
+  -v, --voice              voice, support: 1-49
   -V, --voice-show         show all voices
   -s, --silence-threshold  the duration (in milliseconds) of silence after which speech is considered to have ended. Default: 2000ms
   -t, --min-speech-time    the minimum duration (in milliseconds) of a speech segment to be considered valid. Speech shorter than this threshold will be ignored. Default: 100ms
@@ -166,7 +166,6 @@ Options:
             models: [
                 Model(
                     name: "qwen3-omni-flash-2025-12-01", # 模型名称，目前只支持qwen3-omni系列
-                    pricing: "(in: 0.0158/k(0~32k), out: 0.0626/k(0~32k))",
                     discription: "Qwen-Omni 模型能够接收文本、图片、音频、视频等多种模态的组合输入，并生成文本或语音形式的回复，提供多种拟人音色，支持多语言和方言的语音输出，可应用于文本创作、视觉识别、语音助手等场景。上下文65,536，最大输入49,152，最大输出16,384",
                     group: "Qwen",
                     is_default: true,

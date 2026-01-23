@@ -49,7 +49,7 @@ After starting, you can interact with the assistant via microphone. Note: In noi
 
 Use voice number 4 (Chelsie) voice:
 ```
-gouzi -v 3
+gouzi -v 4
 ```
 **2. List all voices supported by the model**
 
@@ -142,7 +142,7 @@ Options:
   -p, --prompt             prompt index
   -T, --tone               voice clone tone color file
   -M, --model              openvoice model path, default: ./checkpoints_v2/converter
-  -v, --voice              voice, support: 0-48
+  -v, --voice              voice, support: 1-49
   -V, --voice-show         show all voices
   -s, --silence-threshold  the duration (in milliseconds) of silence after which speech is considered to have ended. Default: 2000ms
   -t, --min-speech-time    the minimum duration (in milliseconds) of a speech segment to be considered valid. Speech shorter than this threshold will be ignored. Default: 100ms
@@ -168,7 +168,6 @@ Options:
             models: [
                 Model(
                     name: "qwen3-omni-flash-2025-12-01", # Model name; only qwen3-omni series supported
-                    pricing: "(in: 0.0158/k(0~32k), out: 0.0626/k(0~32k))",
                     discription: "Qwen-Omni accepts multimodal inputs (text, image, audio, video) and generates text or speech responses. Offers multiple lifelike voices, supports multilingual and dialect outputs. Suitable for text creation, visual recognition, voice assistants, etc. Context: 65,536 tokens; max input: 49,152 tokens; max output: 16,384 tokens",
                     group: "Qwen",
                     is_default: true,

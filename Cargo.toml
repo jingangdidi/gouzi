@@ -1,0 +1,71 @@
+[workspace]
+members = [
+    "core",
+    "voice_clone_lib",
+]
+
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+strip = true
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+description = "audio assistant with voice clone"
+repository = "https://github.com/jingangdidi/gouzi"
+keywords = ["audio assistant", "voice clone"]
+license = "MIT"
+
+[workspace.dependencies]
+argh = { version = "0.1.10" }
+thiserror = { version = "1.0" }
+chrono = { version = "0.4" }
+#openai_dive = { version = "=1.1.0", features = ["stream", "download"] }
+#openai_dive = { path = "openai-client-1.1.0/openai_dive", features = ["stream", "download"] }
+#openai_dive = { git = "https://github.com/jingangdidi/openai-client.git", features = ["stream", "download"], branch = "1.1.0-voice" }
+openai_dive = { git = "https://github.com/jingangdidi/openai-client.git", features = ["stream", "download"], rev = "e977fe64433570a274a00294d0ec789c9f244c01" } # 1.4.0-voice
+futures = { version = "0.3" }
+uuid = { version = "1.10.0", features = ["v4"] }
+tokio = { version = "1.34", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0" }
+tracing = { version = "0.1.32" }
+tracing-subscriber = { version = "0.3.9", features = ["env-filter", "local-time"] }
+once_cell = { version = "1.19" }
+#async-stream = { version = "0.3.6" }
+time = { version = "0.3.36" }
+#anyhow = { version = "1.0" }
+#tokio-util = { version = "0.7.12", features = ["io"] }
+ron = { version = "0.10.1" }
+base64 = { version = "0.22" }
+#image = { version = "0.25.8" }
+rodio = { version = "0.21.1" }
+cpal = { version = "0.16" }
+hound = { version = "3.5.1" }
+rubato = { version = "0.16.2" }
+
+# voice clone
+
+# https://github.com/huggingface/candle/issues/2990
+candle-core = { git = "https://github.com/jingangdidi/candle", package = "candle-core", branch = "main" } # cpu
+#candle-core = { git = "https://github.com/jingangdidi/candle", package = "candle-core", branch = "main", features = ["cuda"] } # cuda
+
+candle-nn = { git = "https://github.com/jingangdidi/candle", package = "candle-nn", branch = "main" } # cpu
+#candle-nn = { git = "https://github.com/jingangdidi/candle", package = "candle-nn", branch = "main", features = ["cuda"] } # cuda
+
+symphonia = { version = "0.5.4", features = ["all-codecs", "all-formats"] }
+#symphonia = { version = "0.5.4", features = ["isomp4", "mp3", "aac"] } # https://docs.rs/symphonia/latest/src/symphonia/lib.rs.html#165
+
+num-complex = { version = "0.4.6" }
+rustfft = { version = "6.4.0" }
+
+memmap2 = { version = "0.9.3", features = ["stable_deref_trait"] }
+safetensors = { version = "0.4.1" }
+
+rayon = { version = "1.7.0" }
+anyhow = { version = "1.0" }
+
+voice_clone_lib = { path = "./voice_clone_lib" }
